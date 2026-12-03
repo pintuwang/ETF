@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "start": "2015-12-31",
   "funds": {
     "XUS": {
       "name": "Xtrackers S&P 500 UCITS ETF",
       "proxy": "SPY",
-      "cagr_sgd": 0.13218,
-      "cagr_usd": 0.14143,
-      "vol_ann_sgd": 0.18418,
+      "cagr_sgd": 0.13199,
+      "cagr_usd": 0.14121,
+      "vol_ann_sgd": 0.18414,
       "max_drawdown_sgd": -0.30723,
       "max_drawdown_trough": "2020-03-23",
       "calendar_returns_sgd": {
@@ -21,15 +21,15 @@
         "2023": 0.23759,
         "2024": 0.28459,
         "2025": 0.11066,
-        "2026": 0.10252
+        "2026": 0.10084
       }
     },
     "EUS": {
       "name": "Xtrackers S&P 500 Equal Weight UCITS ETF",
       "proxy": "RSP",
-      "cagr_sgd": 0.10867,
-      "cagr_usd": 0.11773,
-      "vol_ann_sgd": 0.18639,
+      "cagr_sgd": 0.10857,
+      "cagr_usd": 0.11761,
+      "vol_ann_sgd": 0.18634,
       "max_drawdown_sgd": -0.36419,
       "max_drawdown_trough": "2020-03-23",
       "calendar_returns_sgd": {
@@ -43,15 +43,15 @@
         "2023": 0.11451,
         "2024": 0.15946,
         "2025": 0.04817,
-        "2026": 0.17067
+        "2026": 0.16986
       }
     },
     "XND": {
       "name": "Xtrackers Nasdaq 100 UCITS ETF",
       "proxy": "QQQ",
-      "cagr_sgd": 0.17522,
-      "cagr_usd": 0.18482,
-      "vol_ann_sgd": 0.23038,
+      "cagr_sgd": 0.17579,
+      "cagr_usd": 0.18537,
+      "vol_ann_sgd": 0.23035,
       "max_drawdown_sgd": -0.35615,
       "max_drawdown_trough": "2022-12-28",
       "calendar_returns_sgd": {
@@ -65,15 +65,15 @@
         "2023": 0.51962,
         "2024": 0.29218,
         "2025": 0.13984,
-        "2026": 0.10003
+        "2026": 0.10636
       }
     },
     "XWR": {
       "name": "Xtrackers MSCI World UCITS ETF",
       "proxy": "URTH",
-      "cagr_sgd": 0.11149,
-      "cagr_usd": 0.12058,
-      "vol_ann_sgd": 0.17848,
+      "cagr_sgd": 0.11137,
+      "cagr_usd": 0.12043,
+      "vol_ann_sgd": 0.17844,
       "max_drawdown_sgd": -0.30918,
       "max_drawdown_trough": "2020-03-23",
       "calendar_returns_sgd": {
@@ -87,7 +87,7 @@
         "2023": 0.21696,
         "2024": 0.22169,
         "2025": 0.14576,
-        "2026": 0.09806
+        "2026": 0.09705
       }
     }
   }
