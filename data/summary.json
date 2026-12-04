@@ -5,7 +5,7 @@
     "XUS": {
       "name": "Xtrackers S&P 500 UCITS ETF",
       "proxy": "SPY",
-      "cagr_sgd": 0.13199,
+      "cagr_sgd": 0.13193,
       "cagr_usd": 0.14121,
       "vol_ann_sgd": 0.18414,
       "max_drawdown_sgd": -0.30723,
@@ -21,13 +21,13 @@
         "2023": 0.23759,
         "2024": 0.28459,
         "2025": 0.11066,
-        "2026": 0.10084
+        "2026": 0.10026
       }
     },
     "EUS": {
       "name": "Xtrackers S&P 500 Equal Weight UCITS ETF",
       "proxy": "RSP",
-      "cagr_sgd": 0.10857,
+      "cagr_sgd": 0.10852,
       "cagr_usd": 0.11761,
       "vol_ann_sgd": 0.18634,
       "max_drawdown_sgd": -0.36419,
@@ -43,13 +43,13 @@
         "2023": 0.11451,
         "2024": 0.15946,
         "2025": 0.04817,
-        "2026": 0.16986
+        "2026": 0.16924
       }
     },
     "XND": {
       "name": "Xtrackers Nasdaq 100 UCITS ETF",
       "proxy": "QQQ",
-      "cagr_sgd": 0.17579,
+      "cagr_sgd": 0.17573,
       "cagr_usd": 0.18537,
       "vol_ann_sgd": 0.23035,
       "max_drawdown_sgd": -0.35615,
@@ -65,13 +65,13 @@
         "2023": 0.51962,
         "2024": 0.29218,
         "2025": 0.13984,
-        "2026": 0.10636
+        "2026": 0.10578
       }
     },
     "XWR": {
       "name": "Xtrackers MSCI World UCITS ETF",
       "proxy": "URTH",
-      "cagr_sgd": 0.11137,
+      "cagr_sgd": 0.11131,
       "cagr_usd": 0.12043,
       "vol_ann_sgd": 0.17844,
       "max_drawdown_sgd": -0.30918,
@@ -87,7 +87,7 @@
         "2023": 0.21696,
         "2024": 0.22169,
         "2025": 0.14576,
-        "2026": 0.09705
+        "2026": 0.09647
       }
     }
   }
