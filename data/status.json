@@ -1,73 +1,72 @@
 {
-  "run_utc": "2026-12-31T02:52:01+00:00",
+  "run_utc": "2027-01-01T02:58:22+00:00",
   "symbols": {
     "SGD=X": {
       "ok": true,
       "mode": "incremental (+1 rows)",
-      "last_date": "2026-12-31",
-      "rows": 2869
+      "last_date": "2027-01-01",
+      "rows": 2870
     },
     "SPY": {
       "ok": true,
       "mode": "incremental (+1 rows)",
-      "last_date": "2026-12-30",
-      "rows": 2765
+      "last_date": "2026-12-31",
+      "rows": 2766
     },
     "RSP": {
       "ok": true,
       "mode": "incremental (+1 rows)",
-      "last_date": "2026-12-30",
-      "rows": 2765
+      "last_date": "2026-12-31",
+      "rows": 2766
     },
     "QQQ": {
       "ok": true,
       "mode": "incremental (+1 rows)",
-      "last_date": "2026-12-30",
-      "rows": 2765
+      "last_date": "2026-12-31",
+      "rows": 2766
     },
     "URTH": {
       "ok": true,
       "mode": "incremental (+1 rows)",
-      "last_date": "2026-12-30",
-      "rows": 2765
+      "last_date": "2026-12-31",
+      "rows": 2766
     },
     "XUS.SI": {
       "ok": true,
-      "mode": "incremental (+1 rows)",
+      "mode": "incremental (+0 rows)",
       "last_date": "2026-12-31",
       "rows": 57
     },
     "EUS.SI": {
       "ok": true,
-      "mode": "full-refetch",
+      "mode": "incremental (+1 rows)",
       "last_date": "2026-12-31",
-      "rows": 56
+      "rows": 57
     },
     "XND.SI": {
       "ok": true,
-      "mode": "full-refetch",
+      "mode": "incremental (+0 rows)",
       "last_date": "2026-12-31",
       "rows": 56
     },
     "XWR.SI": {
       "ok": true,
-      "mode": "incremental (+1 rows)",
-      "last_date": "2026-12-31",
-      "rows": 57
+      "mode": "full-refetch",
+      "last_date": "2026-12-30",
+      "rows": 56
     }
   },
   "warnings": [
     "XUS.SI: 29.7% move on 2026-10-13 (check, not removed)",
     "XUS.SI: 21.7% move on 2026-11-23 (check, not removed)",
     "XUS.SI: 29.0% move on 2026-11-24 (check, not removed)",
-    "EUS.SI: overlap close mismatch 0.51% -> full refetch",
     "EUS.SI: 29.5% move on 2026-10-13 (check, not removed)",
     "EUS.SI: 22.5% move on 2026-11-23 (check, not removed)",
     "EUS.SI: 29.8% move on 2026-11-24 (check, not removed)",
-    "XND.SI: overlap close mismatch 0.69% -> full refetch",
     "XND.SI: 27.9% move on 2026-10-13 (check, not removed)",
     "XND.SI: 21.4% move on 2026-11-23 (check, not removed)",
     "XND.SI: 28.8% move on 2026-11-24 (check, not removed)",
+    "XWR.SI: overlap close mismatch 0.51% -> full refetch",
     "XWR.SI: 29.5% move on 2026-10-13 (check, not removed)",
     "XWR.SI: 22.2% move on 2026-11-23 (check, not removed)",
     "XWR.SI: 29.8% move on 2026-11-24 (check, not removed)"
